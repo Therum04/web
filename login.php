@@ -48,7 +48,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Iniciar Sesión | Desarrolladores HASSAN</title>
     <meta name="robots" content="noindex, nofollow">
-    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
     <script src="lib/tailwind.min.js"></script>
     <script src="lib/lucide.min.js"></script>
     <link rel="stylesheet" href="lib/fonts.css">
