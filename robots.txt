@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /login.php
+Disallow: /logout.php
+Disallow: /panel.php
+
+Sitemap: https://desarrolladoreshassan.com/sitemap.xml
