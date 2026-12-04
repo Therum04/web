@@ -63,6 +63,7 @@
         "name": "Servicios de desarrollo de software",
         "itemListElement": [
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Desarrollo de Software" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Desarrollo de Páginas Web" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Aplicaciones a Medida" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Aplicaciones Móviles" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Soluciones en la Nube" } },
@@ -72,7 +73,7 @@
     }
     </script>
 
-    <link rel="icon" type="image/png" href="/img/favicon.png">
+    <link rel="icon" type="image/png" href="img/favicon.png">
     <!-- Tailwind CSS (local) -->
     <script src="lib/tailwind.min.js"></script>
     <!-- Lucide Icons (local) -->
@@ -170,11 +171,10 @@
                 <!-- Desktop Menu Links -->
                 <nav class="hidden md:flex items-center space-x-1 lg:space-x-6">
                     <a href="#inicio" class="text-sm font-medium text-white hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Inicio</a>
-                    <a href="#quienes-somos" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Quiénes Somos</a>
-                    <a href="#mision-vision" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Misión y Visión</a>
-                    <a href="#servicios" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Servicios</a>
-                    <a href="#clientes" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Clientes</a>
-                    <a href="#proyectos" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Proyectos</a>
+                    <a href="desarrollo-software-a-medida/" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Software</a>
+                    <a href="desarrollo-paginas-web/" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Páginas web</a>
+                    <a href="desarrollo-apps-moviles/" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Apps</a>
+                    <a href="proyectos/" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Proyectos</a>
                 </nav>
 
                 <!-- Action Button Desktop -->
@@ -204,10 +204,13 @@
             <a href="#quienes-somos" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Quiénes Somos</a>
             <a href="#mision-vision" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Misión y Visión</a>
             <a href="#servicios" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Servicios</a>
+            <a href="desarrollo-software-a-medida/" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Software a medida</a>
+            <a href="desarrollo-paginas-web/" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Desarrollo web</a>
+            <a href="desarrollo-apps-moviles/" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Apps móviles</a>
             <a href="#clientes" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Clientes</a>
-            <a href="/proyectos/" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Proyectos Exitosos</a>
+            <a href="proyectos/" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Proyectos Exitosos</a>
             <a href="login.php" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Iniciar Sesión</a>
-            <a href="/contacto/" class="mobile-link block px-4 py-3 text-center font-semibold text-white bg-brand-orange rounded-xl mt-4">Cotizar Proyecto</a>
+            <a href="#contacto" class="mobile-link block px-4 py-3 text-center font-semibold text-white bg-brand-orange rounded-xl mt-4">Cotizar Proyecto</a>
         </div>
     </header>
 
@@ -509,9 +512,9 @@
                     <p class="text-slate-600 text-sm leading-relaxed mb-6">
                         Construcción de sistemas backend y frontend robustos con código limpio, arquitectura desacoplada y alta escalabilidad.
                     </p>
-                    <span class="inline-flex items-center text-xs font-bold text-brand-orange uppercase tracking-wider">
+                    <a href="desarrollo-software-a-medida/" class="inline-flex items-center text-xs font-bold text-brand-orange uppercase tracking-wider">
                         Ver Detalles <i data-lucide="arrow-right" class="w-3.5 h-3.5 ml-1"></i>
-                    </span>
+                    </a>
                 </div>
 
                 <!-- Service 2: Aplicaciones a Medida -->
@@ -523,9 +526,9 @@
                     <p class="text-slate-600 text-sm leading-relaxed mb-6">
                         Sistemas de gestión ERP, CRM y portales corporativos diseñados con flujos específicos adaptados 100% a tus reglas de negocio.
                     </p>
-                    <span class="inline-flex items-center text-xs font-bold text-brand-orange uppercase tracking-wider">
+                    <a href="desarrollo-software-a-medida/" class="inline-flex items-center text-xs font-bold text-brand-orange uppercase tracking-wider">
                         Ver Detalles <i data-lucide="arrow-right" class="w-3.5 h-3.5 ml-1"></i>
-                    </span>
+                    </a>
                 </div>
 
                 <!-- Service 3: Aplicaciones Móviles -->
@@ -537,9 +540,9 @@
                     <p class="text-slate-600 text-sm leading-relaxed mb-6">
                         Desarrollo nativo y multiplataforma (iOS y Android) con experiencias de usuario fluidas, rápidas e intuitivas.
                     </p>
-                    <span class="inline-flex items-center text-xs font-bold text-brand-orange uppercase tracking-wider">
+                    <a href="desarrollo-apps-moviles/" class="inline-flex items-center text-xs font-bold text-brand-orange uppercase tracking-wider">
                         Ver Detalles <i data-lucide="arrow-right" class="w-3.5 h-3.5 ml-1"></i>
-                    </span>
+                    </a>
                 </div>
 
                 <!-- Service 4: Soluciones en la Nube -->
@@ -556,7 +559,21 @@
                     </span>
                 </div>
 
-                <!-- Service 5: Soporte y Mantenimiento -->
+                <!-- Service 5: Desarrollo Web -->
+                <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-navy text-white flex items-center justify-center mb-6 group-hover:bg-brand-orange transition-colors">
+                        <i data-lucide="globe-2" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-brand-navy mb-3">Desarrollo de Páginas Web</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        Sitios web y plataformas digitales diseñados para presentar tu negocio y facilitar el contacto con tus clientes.
+                    </p>
+                    <a href="desarrollo-paginas-web/" class="inline-flex items-center text-xs font-bold text-brand-orange uppercase tracking-wider">
+                        Ver Detalles <i data-lucide="arrow-right" class="w-3.5 h-3.5 ml-1"></i>
+                    </a>
+                </div>
+
+                <!-- Service 6: Soporte y Mantenimiento -->
                 <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group md:col-span-2 lg:col-span-1">
                     <div class="w-14 h-14 rounded-2xl bg-brand-navy text-white flex items-center justify-center mb-6 group-hover:bg-brand-orange transition-colors">
                         <i data-lucide="shield-check" class="w-7 h-7"></i>
@@ -891,8 +908,8 @@
                         <li><a href="#quienes-somos" class="hover:text-brand-orange transition-colors">Quiénes Somos</a></li>
                         <li><a href="#mision-vision" class="hover:text-brand-orange transition-colors">Misión y Visión</a></li>
                         <li><a href="#servicios" class="hover:text-brand-orange transition-colors">Servicios</a></li>
-                        <li><a href="/proyectos/" class="hover:text-brand-orange transition-colors">Proyectos</a></li>
-                        <li><a href="/contacto/" class="hover:text-brand-orange transition-colors">Contacto</a></li>
+                        <li><a href="proyectos/" class="hover:text-brand-orange transition-colors">Proyectos</a></li>
+                        <li><a href="#contacto" class="hover:text-brand-orange transition-colors">Contacto</a></li>
                         <li><a href="login.php" class="hover:text-brand-orange transition-colors">Iniciar Sesión</a></li>
                     </ul>
                 </div>
@@ -901,10 +918,10 @@
                 <div>
                     <h4 class="text-sm font-bold uppercase tracking-wider mb-4 text-white">Servicios</h4>
                     <ul class="space-y-2 text-sm text-slate-400">
-                        <li><a href="#servicios" class="hover:text-brand-orange transition-colors">Desarrollo de Software</a></li>
-                        <li><a href="#servicios" class="hover:text-brand-orange transition-colors">Apps a Medida</a></li>
-                        <li><a href="#servicios" class="hover:text-brand-orange transition-colors">Aplicaciones Móviles</a></li>
-                        <li><a href="#servicios" class="hover:text-brand-orange transition-colors">Soluciones en la Nube</a></li>
+                        <li><a href="desarrollo-software-a-medida/" class="hover:text-brand-orange transition-colors">Desarrollo de Software</a></li>
+                        <li><a href="desarrollo-paginas-web/" class="hover:text-brand-orange transition-colors">Desarrollo Web</a></li>
+                        <li><a href="desarrollo-apps-moviles/" class="hover:text-brand-orange transition-colors">Aplicaciones Móviles</a></li>
+                        <li><a href="desarrollo-software-a-medida/" class="hover:text-brand-orange transition-colors">Soluciones en la Nube</a></li>
                         <li><a href="#servicios" class="hover:text-brand-orange transition-colors">Soporte Continuo</a></li>
                     </ul>
                 </div>

@@ -2,56 +2,32 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://desarrolladoreshassan.com/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://desarrolladoreshassan.com/#inicio</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://desarrolladoreshassan.com/desarrollo-software-a-medida/</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://desarrolladoreshassan.com/#quienes-somos/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://desarrolladoreshassan.com/desarrollo-paginas-web/</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://desarrolladoreshassan.com/#quienes-somos/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://desarrolladoreshassan.com/desarrollo-apps-moviles/</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://desarrolladoreshassan.com/#mision-vision</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://desarrolladoreshassan.com/proyectos/</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://desarrolladoreshassan.com/#servicios</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://desarrolladoreshassan.com/#clientes</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://desarrolladoreshassan.com/#proyectos</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://desarrolladoreshassan.com/#contacto</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
 </urlset>

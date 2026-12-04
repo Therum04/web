@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos de Software, Web y Apps | HASSAN</title>
+    <meta name="description" content="Conoce proyectos de software, sistemas web y aplicaciones móviles desarrollados por Desarrolladores HASSAN en Trujillo y Perú.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://desarrolladoreshassan.com/proyectos/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_PE">
+    <meta property="og:site_name" content="Desarrolladores HASSAN">
+    <meta property="og:url" content="https://desarrolladoreshassan.com/proyectos/">
+    <meta property="og:title" content="Proyectos de Software, Web y Apps | HASSAN">
+    <meta property="og:description" content="Explora soluciones de software y aplicaciones desarrolladas por HASSAN.">
+    <meta property="og:image" content="https://desarrolladoreshassan.com/img/logo.png">
+    <meta name="theme-color" content="#0B192C">
+    <link rel="icon" type="image/png" href="../img/favicon.png">
+    <script src="../lib/tailwind.min.js"></script>
+    <link rel="stylesheet" href="../lib/fonts.css">
+    <script>
+        tailwind.config = { theme: { extend: { colors: { brand: { navy: '#0B192C', orange: '#FF6B00', orangeHover: '#E05D00' } }, fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Outfit', 'sans-serif'] } } } };
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+    <header class="bg-brand-navy text-white">
+        <nav class="max-w-6xl mx-auto px-5 py-5 flex flex-wrap items-center justify-between gap-4" aria-label="Navegación principal">
+            <a href="../" class="flex items-center gap-3 font-display text-xl font-extrabold"><img src="../img/logo.png" alt="" class="h-10 w-auto bg-white rounded-lg p-1">HASSAN<span class="text-brand-orange">.</span></a>
+            <div class="flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-200">
+                <a href="../" class="hover:text-brand-orange">Inicio</a>
+                <a href="../desarrollo-software-a-medida/" class="hover:text-brand-orange">Software</a>
+                <a href="../desarrollo-paginas-web/" class="hover:text-brand-orange">Páginas web</a>
+                <a href="../desarrollo-apps-moviles/" class="hover:text-brand-orange">Apps móviles</a>
+                <a href="./" aria-current="page" class="text-brand-orange">Proyectos</a>
+            </div>
+            <div class="flex flex-wrap gap-2 text-sm">
+                <a href="../login.php" class="rounded-lg border border-white/20 px-4 py-2 font-semibold text-slate-100 hover:bg-white/10">Iniciar Sesión</a>
+                <a href="../#contacto" class="rounded-lg bg-brand-orange px-4 py-2 font-semibold text-white hover:bg-brand-orangeHover">Cotizar Proyecto</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="bg-brand-navy text-white">
+            <div class="max-w-6xl mx-auto px-5 py-16 sm:py-20">
+                <p class="text-brand-orange font-bold uppercase tracking-widest text-sm mb-4">Casos de trabajo</p>
+                <h1 class="font-display text-4xl sm:text-5xl font-black max-w-4xl leading-tight">Proyectos de software, web y aplicaciones móviles</h1>
+                <p class="mt-5 text-lg text-slate-300 max-w-2xl">Explora algunas de las soluciones desarrolladas por HASSAN para responder a distintas necesidades de negocio.</p>
+            </div>
+        </section>
+        <section class="max-w-6xl mx-auto px-5 py-12 sm:py-16">
+            <div class="flex flex-wrap gap-3 mb-8" aria-label="Filtrar proyectos">
+                <button type="button" class="project-filter rounded-lg px-4 py-2 bg-brand-orange text-white font-semibold" data-filter="all" aria-pressed="true">Todos</button>
+                <button type="button" class="project-filter rounded-lg px-4 py-2 bg-white border border-slate-200 font-semibold" data-filter="web" aria-pressed="false">Sistemas web</button>
+                <button type="button" class="project-filter rounded-lg px-4 py-2 bg-white border border-slate-200 font-semibold" data-filter="movil" aria-pressed="false">Apps móviles</button>
+                <button type="button" class="project-filter rounded-lg px-4 py-2 bg-white border border-slate-200 font-semibold" data-filter="nube" aria-pressed="false">Nube y ERP</button>
+            </div>
+            <div id="projects-container" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" aria-live="polite">
+                <p class="col-span-full text-slate-600">Cargando proyectos…</p>
+            </div>
+        </section>
+        <section class="bg-white border-y border-slate-100">
+            <div class="max-w-6xl mx-auto px-5 py-12 flex flex-wrap items-center justify-between gap-5">
+                <div>
+                    <h2 class="font-display text-2xl font-extrabold text-brand-navy">¿Tienes un proyecto en mente?</h2>
+                    <p class="mt-2 text-slate-600">Conversemos sobre una solución para tu empresa.</p>
+                </div>
+                <a href="https://wa.me/51986122933?text=Hola%2C%20quiero%20conversar%20sobre%20un%20proyecto" class="px-6 py-3 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white font-bold">Contactar por WhatsApp</a>
+            </div>
+        </section>
+        <section class="max-w-6xl mx-auto px-5 py-12">
+            <h2 class="font-display text-2xl font-extrabold text-brand-navy">Nuestros servicios</h2>
+            <div class="flex flex-wrap gap-4 mt-5">
+                <a class="text-brand-orange font-semibold underline" href="../desarrollo-software-a-medida/">Desarrollo de software a medida</a>
+                <a class="text-brand-orange font-semibold underline" href="../desarrollo-paginas-web/">Desarrollo de páginas web</a>
+                <a class="text-brand-orange font-semibold underline" href="../desarrollo-apps-moviles/">Desarrollo de apps móviles</a>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-brand-navy text-slate-300">
+        <div class="max-w-6xl mx-auto px-5 py-8 flex flex-wrap justify-between gap-4 text-sm">
+            <span>© 2026 Desarrolladores HASSAN</span>
+            <a href="../" class="hover:text-brand-orange">Volver al inicio</a>
+            <a href="https://wa.me/51986122933" class="hover:text-brand-orange">Contactar por WhatsApp</a>
+        </div>
+    </footer>
+    <a href="https://wa.me/51986122933?text=Hola%2C%20quiero%20conversar%20sobre%20un%20proyecto" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full bg-green-600 px-5 py-3 font-bold text-white shadow-xl transition hover:bg-green-700">
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor"><path d="M12 2a9.8 9.8 0 0 0-8.45 14.76L2.2 22l5.42-1.42A9.8 9.8 0 1 0 12 2Zm0 17.8a8 8 0 0 1-4.08-1.12l-.29-.17-3.22.84.86-3.13-.19-.31A8 8 0 1 1 12 19.8Zm4.4-5.98c-.24-.12-1.43-.7-1.65-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.43-1.34-1.67-.14-.24-.02-.37.1-.49.1-.1.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.2-.47-.4-.4-.54-.4h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.7 2.6 4.12 3.64.58.25 1.03.4 1.38.51.58.18 1.1.15 1.51.09.46-.07 1.43-.58 1.63-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28Z"/></svg>
+        WhatsApp
+    </a>
+    <script>
+        const container = document.getElementById('projects-container');
+        const buttons = Array.from(document.querySelectorAll('.project-filter'));
+        let projects = [];
+
+        function safeHttpUrl(value) {
+            try {
+                const normalized = String(value).trim();
+                const url = /^https?:\/\//i.test(normalized)
+                    ? new URL(normalized)
+                    : new URL(normalized.replace(/^\/+/, ''), new URL('../', window.location.href));
+                return url.protocol === 'http:' || url.protocol === 'https:' ? url.href : '';
+            } catch {
+                return '';
+            }
+        }
+
+        function renderProjects(filter) {
+            container.replaceChildren();
+            const visible = projects.filter(project => filter === 'all' || project.categoria === filter);
+            if (!visible.length) {
+                const message = document.createElement('p');
+                message.className = 'col-span-full text-slate-600';
+                message.textContent = projects.length ? 'No hay proyectos en esta categoría.' : 'Aún no hay proyectos publicados.';
+                container.appendChild(message);
+                return;
+            }
+
+            visible.forEach(project => {
+                const card = document.createElement('article');
+                card.className = 'overflow-hidden rounded-2xl bg-white border border-slate-200 shadow-sm';
+
+                const imageUrl = safeHttpUrl(project.imagen || '');
+                if (imageUrl) {
+                    const image = document.createElement('img');
+                    image.src = imageUrl;
+                    image.alt = project.titulo || 'Proyecto de HASSAN';
+                    image.loading = 'lazy';
+                    image.className = 'w-full h-48 object-cover';
+                    card.appendChild(image);
+                }
+
+                const content = document.createElement('div');
+                content.className = 'p-6';
+                const title = document.createElement('h2');
+                title.className = 'font-display text-xl font-bold text-brand-navy';
+                title.textContent = project.titulo || 'Proyecto';
+                const description = document.createElement('p');
+                description.className = 'mt-3 text-slate-600 text-sm leading-relaxed';
+                description.textContent = project.descripcion || '';
+                content.append(title, description);
+
+                if (Array.isArray(project.tecnologias) && project.tecnologias.length) {
+                    const technologies = document.createElement('p');
+                    technologies.className = 'mt-4 text-xs text-slate-500';
+                    technologies.textContent = project.tecnologias.join(' · ');
+                    content.appendChild(technologies);
+                }
+
+                const demoUrl = safeHttpUrl(project.demo_url || '');
+                if (demoUrl) {
+                    const demo = document.createElement('a');
+                    demo.href = demoUrl;
+                    demo.target = '_blank';
+                    demo.rel = 'noopener noreferrer';
+                    demo.className = 'inline-block mt-4 text-sm font-semibold text-brand-orange underline';
+                    demo.textContent = 'Ver demo';
+                    content.appendChild(demo);
+                }
+                card.appendChild(content);
+                container.appendChild(card);
+            });
+        }
+
+        buttons.forEach(button => button.addEventListener('click', () => {
+            buttons.forEach(item => {
+                item.setAttribute('aria-pressed', String(item === button));
+                item.classList.toggle('bg-brand-orange', item === button);
+                item.classList.toggle('text-white', item === button);
+                item.classList.toggle('bg-white', item !== button);
+                item.classList.toggle('border', item !== button);
+                item.classList.toggle('border-slate-200', item !== button);
+            });
+            renderProjects(button.getAttribute('data-filter'));
+        }));
+
+        fetch('../api/proyectos.php', { cache: 'no-store' })
+            .then(response => {
+                if (!response.ok) throw new Error('HTTP ' + response.status);
+                return response.json();
+            })
+            .then(data => {
+                if (!Array.isArray(data)) throw new Error('Respuesta inválida');
+                projects = data;
+                renderProjects('all');
+            })
+            .catch(error => {
+                console.error('Error cargando proyectos:', error);
+                container.replaceChildren();
+                const message = document.createElement('p');
+                message.className = 'col-span-full text-slate-600';
+                message.textContent = 'No se pudieron cargar los proyectos en este momento.';
+                container.appendChild(message);
+            });
+    </script>
+</body>
+</html>
