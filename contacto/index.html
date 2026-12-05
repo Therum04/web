@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Desarrolladores HASSAN</title>
+    <meta name="description" content="Cotiza tu página web con Desarrolladores HASSAN. Completa el formulario y un especialista te responderá en menos de 24 horas.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0B192C">
+    <link rel="icon" type="image/png" href="../img/favicon.png">
+    <script src="../lib/tailwind.min.js"></script>
+    <script src="../lib/lucide.min.js"></script>
+    <link rel="stylesheet" href="../lib/fonts.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { brand: { navy: '#0B192C', orange: '#FF6B00', orangeHover: '#E05D00', grayBg: '#F8FAFC' } },
+                    fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Outfit', 'sans-serif'] },
+                    boxShadow: { 'glow': '0 10px 25px -5px rgba(255, 107, 0, 0.3)' }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-text { background: linear-gradient(135deg, #FF6B00 0%, #FF9E2C 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body class="bg-brand-grayBg text-slate-800 font-sans antialiased selection:bg-brand-orange selection:text-white">
+            <header id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 py-3 bg-brand-navy/95 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between">
+                <a href="../index.html" class="flex items-center gap-3 group">
+                    <div class="relative bg-white rounded-xl p-1.5 shadow-md border border-white/20 group-hover:border-brand-orange transition-all duration-300">
+                        <img src="../img/logo.png" alt="Logo Desarrolladores HASSAN" class="h-10 sm:h-12 w-auto object-contain rounded-lg">
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-[10px] sm:text-xs font-semibold tracking-widest text-slate-300 uppercase">DESARROLLADORES</span>
+                        <span class="font-display text-lg sm:text-xl font-extrabold tracking-tight text-white leading-none">HASSAN<span class="text-brand-orange">.</span></span>
+                    </div>
+                </a>
+                <nav class="hidden md:flex items-center space-x-1 lg:space-x-6" aria-label="Navegación principal">
+                    <a href="../index.html#inicio" class="text-sm font-medium text-white hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Inicio</a>
+                    <a href="../desarrollo-software-a-medida/" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Software</a>
+                    <a href="../desarrollo-paginas-web/" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Páginas web</a>
+                    <a href="../desarrollo-apps-moviles/" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Apps</a>
+                    <a href="../proyectos/" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Proyectos</a>
+                </nav>
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="../login.php" class="inline-flex items-center justify-center px-4 py-2.5 text-sm font-semibold text-slate-200 hover:text-white bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl transition-colors">
+                        <i data-lucide="lock" class="w-4 h-4 mr-2"></i>
+                        Iniciar Sesión
+                    </a>
+                    <a href="../contacto/" class="inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-brand-orange hover:bg-brand-orangeHover rounded-xl shadow-glow hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+                        Cotizar Proyecto
+                        <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                    </a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" type="button" class="text-slate-300 hover:text-white p-2 rounded-lg focus:outline-none" aria-label="Abrir Menú" aria-expanded="false">
+                        <i data-lucide="menu" id="menu-icon" class="w-7 h-7"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <nav id="mobile-menu" class="hidden md:hidden bg-brand-navy/95 backdrop-blur-xl border-b border-white/10 px-4 pt-2 pb-6 space-y-2 mt-3" aria-label="Navegación móvil">
+            <a href="../index.html#inicio" class="mobile-link block px-4 py-2.5 text-base font-medium text-white hover:bg-white/5 rounded-lg">Inicio</a>
+            <a href="../desarrollo-software-a-medida/" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Software</a>
+            <a href="../desarrollo-paginas-web/" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Páginas web</a>
+            <a href="../desarrollo-apps-moviles/" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Apps</a>
+            <a href="../proyectos/" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Proyectos</a>
+        </nav>
+    </header>
+
+    <main class="pt-24">
+        <section id="contacto" class="py-20 lg:py-28 bg-white relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-12 gap-12">
+                    <div class="lg:col-span-5">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-orange/10 text-brand-orange text-xs font-bold uppercase tracking-wider mb-4">
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                            Contacto Directo
+                        </div>
+                        <h1 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-navy mb-6">
+                            Hagamos realidad tu próxima página web
+                        </h1>
+                        <p class="text-slate-600 mb-8 leading-relaxed">
+                            ¿Tienes una idea en mente o deseas renovar tu sitio actual? Escríbenos y un especialista analizará tus requerimientos.
+                        </p>
+                        <div class="space-y-6 mb-8">
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-2xl bg-brand-grayBg border border-slate-200 flex items-center justify-center text-brand-orange shrink-0">
+                                    <i data-lucide="mail" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Correo Electrónico</h4>
+                                    <a href="mailto:tusolucion@hassan1088.com" class="text-brand-navy font-bold hover:text-brand-orange transition-colors">
+                                        tusolucion@hassan1088.com
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-2xl bg-brand-grayBg border border-slate-200 flex items-center justify-center text-brand-orange shrink-0">
+                                    <i data-lucide="phone" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Atención WhatsApp / Llamadas</h4>
+                                    <a href="https://wa.me/51986122933" target="_blank" rel="noopener noreferrer" class="text-brand-navy font-bold hover:text-brand-orange transition-colors">
+                                        +51 986 122 933
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-2xl bg-brand-grayBg border border-slate-200 flex items-center justify-center text-brand-orange shrink-0">
+                                    <i data-lucide="map-pin" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Oficina Principal</h4>
+                                    <address class="text-brand-navy font-semibold not-italic">
+                                        Calle Las Ponas, Mz. 66, Lt. 19, Urb. La Rinconada, a espaldas del Parque La Amistad, Trujillo, La Libertad, Perú
+                                    </address>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="https://wa.me/51986122933?text=Hola,%20deseo%20cotizar%20una%20p%C3%A1gina%20web" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold transition-colors shadow-lg">
+                            <i data-lucide="message-circle" class="w-5 h-5 mr-2"></i>
+                            Chatear por WhatsApp
+                        </a>
+                    </div>
+                    <div class="lg:col-span-7">
+                        <div class="bg-brand-grayBg p-8 sm:p-10 rounded-3xl border border-slate-200 shadow-xl">
+                            <h2 class="font-display text-2xl font-bold text-brand-navy mb-2">Solicitar Cotización</h2>
+                            <p class="text-sm text-slate-500 mb-6">Completa el formulario y te responderemos en menos de 24 horas.</p>
+                            <form id="quote-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                                <div class="grid sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Nombre Completo *</label>
+                                        <input type="text" id="q-nombre" name="nombre" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-orange focus:border-transparent outline-none bg-white text-sm" placeholder="Ej. Juan Pérez">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Empresa / Organización</label>
+                                        <input type="text" id="q-empresa" name="empresa" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-orange focus:border-transparent outline-none bg-white text-sm" placeholder="Ej. Tech Solutions">
+                                    </div>
+                                </div>
+                                <div class="grid sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Correo Electrónico *</label>
+                                        <input type="email" id="q-email" name="email" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-orange focus:border-transparent outline-none bg-white text-sm" placeholder="juan@empresa.com">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Teléfono / WhatsApp</label>
+                                        <input type="tel" id="q-telefono" name="telefono" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-orange focus:border-transparent outline-none bg-white text-sm" placeholder="+51 987 654 321">
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Servicio de Interés *</label>
+                                    <select id="q-servicio" name="servicio" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-orange focus:border-transparent outline-none bg-white text-sm">
+                                        <option value="">Selecciona un servicio...</option>
+                                        <option value="corporativa">Página web corporativa</option>
+                                        <option value="landing">Landing page</option>
+                                        <option value="tienda">Tienda online / E-commerce</option>
+                                        <option value="portal">Portal o plataforma web</option>
+                                        <option value="rediseno">Rediseño y optimización</option>
+                                        <option value="mantenimiento">Mantenimiento y soporte</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Detalles del Proyecto *</label>
+                                    <textarea id="q-detalles" name="detalles" required rows="4" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-orange focus:border-transparent outline-none bg-white text-sm" placeholder="Cuéntanos sobre los objetivos, funciones principales y tiempos estimados..."></textarea>
+                                </div>
+                                <button type="submit" class="w-full py-4 bg-brand-orange hover:bg-brand-orangeHover text-white font-bold rounded-xl shadow-glow transition-all transform hover:-translate-y-0.5 flex items-center justify-center">
+                                    <i data-lucide="send" class="w-5 h-5 mr-2"></i>
+                                    Enviar Solicitud de Cotización
+                                </button>
+                            </form>
+                            <div id="form-alert" class="hidden mt-4 p-4 rounded-xl bg-emerald-100 border border-emerald-300 text-emerald-800 text-sm flex items-center gap-3">
+                                <i data-lucide="check-circle" class="w-5 h-5 text-emerald-600 shrink-0"></i>
+                                <span>¡Gracias! Tu mensaje ha sido enviado. Un asesor de Hassan se pondrá en contacto pronto.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-brand-navy text-white pt-16 pb-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-white/10">
+                <div class="lg:col-span-2">
+                    <a href="../index.html" class="flex items-center gap-3 mb-5 group">
+                        <div class="bg-white rounded-xl p-2 shadow-md border border-white/20 inline-block">
+                            <img src="../img/logo.png" alt="Logo Desarrolladores HASSAN" class="h-14 w-auto object-contain rounded-lg">
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="text-xs font-semibold tracking-widest text-slate-300 uppercase">DESARROLLADORES</span>
+                            <span class="font-display text-2xl font-black tracking-tight text-white leading-none">HASSAN<span class="text-brand-orange">.</span></span>
+                        </div>
+                    </a>
+                    <p class="text-slate-400 text-sm mb-6 max-w-sm">Soluciones que transforman ideas en software. Especialistas en desarrollo a medida, plataformas móviles y arquitectura cloud.</p>
+                    <div class="flex items-center gap-2 text-xs font-semibold text-brand-orange uppercase tracking-widest">
+                        <span>Innovación</span> • <span>Calidad</span> • <span>Compromiso</span>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-wider mb-4 text-white">Navegación</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><a href="../index.html#inicio" class="hover:text-brand-orange transition-colors">Inicio</a></li>
+                        <li><a href="../desarrollo-software-a-medida/" class="hover:text-brand-orange transition-colors">Software</a></li>
+                        <li><a href="../desarrollo-paginas-web/" class="hover:text-brand-orange transition-colors">Páginas web</a></li>
+                        <li><a href="../desarrollo-apps-moviles/" class="hover:text-brand-orange transition-colors">Apps</a></li>
+                        <li><a href="../proyectos/" class="hover:text-brand-orange transition-colors">Proyectos</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-wider mb-4 text-white">Servicios</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><a href="../desarrollo-software-a-medida/" class="hover:text-brand-orange transition-colors">Desarrollo de Software</a></li>
+                        <li><a href="../desarrollo-paginas-web/" class="hover:text-brand-orange transition-colors">Desarrollo Web</a></li>
+                        <li><a href="../desarrollo-apps-moviles/" class="hover:text-brand-orange transition-colors">Aplicaciones Móviles</a></li>
+                        <li><a href="../servicios/" class="hover:text-brand-orange transition-colors">Soporte Continuo</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-wider mb-4 text-white">Contacto</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li>tusolucion@hassan1088.com</li>
+                        <li>+51 986 122 933</li>
+                        <li class="pt-2 text-xs text-slate-500">© 2026 Desarrolladores Hassan. Todos los derechos reservados.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500">
+                <p>Diseñado para alta eficiencia tecnológica.</p>
+                <div class="flex gap-4 mt-4 sm:mt-0">
+                    <a href="#" class="hover:text-slate-300">Términos de Servicio</a>
+                    <a href="#" class="hover:text-slate-300">Política de Privacidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="fixed bottom-6 right-6 z-50 flex items-center group">
+        <div class="mr-3 bg-white text-slate-800 text-xs font-semibold px-3.5 py-2 rounded-xl shadow-xl border border-slate-200 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-x-2 group-hover:translate-x-0 pointer-events-none hidden sm:block whitespace-nowrap">¡Chatea con un asesor técnico!</div>
+        <a href="https://wa.me/51986122933?text=Hola,%20deseo%20más%20información%20sobre%20los%20servicios%20de%20Desarrolladores%20HASSAN" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" class="relative flex items-center justify-center w-14 h-14 bg-emerald-500 hover:bg-emerald-600 text-white rounded-full shadow-2xl transition-transform duration-300 hover:scale-110 focus:outline-none">
+            <span class="absolute inset-0 rounded-full bg-emerald-400 opacity-75 animate-ping pointer-events-none"></span>
+            <i data-lucide="message-circle" class="w-7 h-7 relative z-10"></i>
+        </a>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+            mobileMenuBtn.setAttribute('aria-expanded', String(!isExpanded));
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        const WHATSAPP_NUMBER = '51986122933';
+
+        function handleFormSubmit(event) {
+            event.preventDefault();
+
+            const nombre = document.getElementById('q-nombre').value.trim();
+            const empresa = document.getElementById('q-empresa').value.trim();
+            const email = document.getElementById('q-email').value.trim();
+            const telefono = document.getElementById('q-telefono').value.trim();
+            const servicio = document.getElementById('q-servicio');
+            const servicioTexto = servicio.options[servicio.selectedIndex].text;
+            const detalles = document.getElementById('q-detalles').value.trim();
+
+            const mensaje =
+                '*Nueva Solicitud de Cotización Web*\n\n' +
+                '*Nombre:* ' + nombre + '\n' +
+                '*Empresa:* ' + (empresa || 'No especificada') + '\n' +
+                '*Correo:* ' + email + '\n' +
+                '*Teléfono:* ' + (telefono || 'No especificado') + '\n' +
+                '*Servicio:* ' + servicioTexto + '\n\n' +
+                '*Detalles del Proyecto:*\n' + detalles;
+
+            const url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(mensaje);
+            window.open(url, '_blank');
+
+            const alertBox = document.getElementById('form-alert');
+            alertBox.classList.remove('hidden');
+            document.getElementById('quote-form').reset();
+            setTimeout(() => {
+                alertBox.classList.add('hidden');
+            }, 6000);
+        }
+    </script>
+</body>
+</html>
