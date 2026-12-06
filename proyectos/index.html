@@ -1,241 +1,241 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Proyectos de Software, Web y Apps | HASSAN</title>
-    <meta name="description" content="Conoce proyectos de software, sistemas web y aplicaciones móviles desarrollados por Desarrolladores HASSAN en Trujillo y Perú.">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://desarrolladoreshassan.com/proyectos/">
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="es_PE">
-    <meta property="og:site_name" content="Desarrolladores HASSAN">
-    <meta property="og:url" content="https://desarrolladoreshassan.com/proyectos/">
-    <meta property="og:title" content="Proyectos de Software, Web y Apps | HASSAN">
-    <meta property="og:description" content="Explora soluciones de software y aplicaciones desarrolladas por HASSAN.">
-    <meta property="og:image" content="https://desarrolladoreshassan.com/img/logo.png">
-    <meta name="theme-color" content="#0B192C">
-    <link rel="icon" type="image/png" href="../img/favicon.png">
-    <script src="../lib/tailwind.min.js"></script>
-    <script src="../lib/lucide.min.js"></script>
-    <link rel="stylesheet" href="../lib/fonts.css">
-    <script>
-        tailwind.config = { theme: { extend: { colors: { brand: { navy: '#0B192C', orange: '#FF6B00', orangeHover: '#E05D00' } }, fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Outfit', 'sans-serif'] } } } };
-    </script>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Proyectos de Software, Web y Apps | HASSAN</title>
+ <meta name="description" content="Conoce proyectos de software, sistemas web y aplicaciones móviles desarrollados por Desarrolladores HASSAN.">
+ <meta name="robots" content="index, follow">
+ <link rel="canonical" href="https://desarrolladoreshassan.com/proyectos/">
+ <meta property="og:type" content="website">
+ <meta property="og:locale" content="es_PE">
+ <meta property="og:site_name" content="Desarrolladores HASSAN">
+ <meta property="og:url" content="https://desarrolladoreshassan.com/proyectos/">
+ <meta property="og:title" content="Proyectos de Software, Web y Apps | HASSAN">
+ <meta property="og:description" content="Explora soluciones de software y aplicaciones desarrolladas por HASSAN.">
+ <meta property="og:image" content="https://desarrolladoreshassan.com/img/logo.png">
+ <meta name="theme-color" content="#0B192C">
+ <link rel="icon" type="image/png" href="../img/favicon.png">
+ <script src="../lib/tailwind.min.js"></script>
+ <script src="../lib/lucide.min.js"></script>
+ <link rel="stylesheet" href="../lib/fonts.css">
+ <script>
+ tailwind.config = { theme: { extend: { colors: { brand: { navy: '#0B192C', orange: '#FF6B00', orangeHover: '#E05D00' } }, fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Outfit', 'sans-serif'] } } } };
+ </script>
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased">
-    <header id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 py-3 bg-brand-navy/95 backdrop-blur-md border-b border-white/10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between">
-                <a href="../#inicio" class="flex items-center gap-3 group">
-                    <div class="relative bg-white rounded-xl p-1.5 shadow-md border border-white/20 group-hover:border-brand-orange transition-all duration-300">
-                        <img src="../img/logo.png" alt="Logo Desarrolladores HASSAN" class="h-10 sm:h-12 w-auto object-contain rounded-lg">
-                    </div>
-                    <div class="flex flex-col">
-                        <span class="text-[10px] sm:text-xs font-semibold tracking-widest text-slate-300 uppercase">DESARROLLADORES</span>
-                        <span class="font-display text-lg sm:text-xl font-extrabold tracking-tight text-white leading-none">HASSAN<span class="text-brand-orange">.</span></span>
-                    </div>
-                </a>
-                                <nav class="hidden md:flex items-center space-x-1 lg:space-x-6">
-                    <a href="../index.html#inicio" class="text-sm font-medium text-white hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Inicio</a>
-                    <a href="../desarrollo-software-a-medida/" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Software</a>
-                    <a href="../desarrollo-paginas-web/" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Páginas web</a>
-                    <a href="../desarrollo-apps-moviles/" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Apps</a>
-                    <a href="../proyectos/" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Proyectos</a>
-                </nav>
-                <div class="hidden md:flex items-center gap-2">
-                    <a href="../login.php" class="inline-flex items-center px-3 py-2 text-sm font-semibold text-slate-200 hover:text-white bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl">
-                        <i data-lucide="lock" class="w-4 h-4 mr-2"></i>Iniciar Sesión
-                    </a>
-                    <a href="../#contacto" class="inline-flex items-center px-3 py-2 text-sm font-semibold text-white bg-brand-orange hover:bg-brand-orangeHover rounded-xl shadow-glow">
-                        Cotizar Proyecto<i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
-                    </a>
-                </div>
-                <div class="md:hidden flex items-center">
-                    <button id="mobile-menu-btn" type="button" class="text-slate-300 hover:text-white p-2 rounded-lg focus:outline-none" aria-label="Abrir Menú" aria-expanded="false">
-                        <i data-lucide="menu" id="menu-icon" class="w-7 h-7"></i>
-                    </button>
-                </div>
-            </div>
-        </div>
-        <nav id="mobile-menu" class="hidden md:hidden bg-brand-navy/95 backdrop-blur-xl border-b border-white/10 px-4 pt-2 pb-6 space-y-2 mt-3" aria-label="Navegación móvil">
-            <a href="../index.html#inicio" class="mobile-link block px-4 py-2.5 text-base font-medium text-white hover:bg-white/5 rounded-lg">Inicio</a>
-            <a href="../desarrollo-software-a-medida/" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Software</a>
-            <a href="../desarrollo-paginas-web/" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Páginas web</a>
-            <a href="../desarrollo-apps-moviles/" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Apps</a>
-            <a href="../proyectos/" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Proyectos</a>
-        </nav>
-    </header>
-    <main>
-        <section class="bg-brand-navy text-white">
-            <div class="max-w-6xl mx-auto px-5 pt-32 pb-16 sm:pt-36 sm:pb-20">
-                <p class="text-brand-orange font-bold uppercase tracking-widest text-sm mb-4">Casos de trabajo</p>
-                <h1 class="font-display text-4xl sm:text-5xl font-black max-w-4xl leading-tight">Proyectos de software, web y aplicaciones móviles</h1>
-                <p class="mt-5 text-lg text-slate-300 max-w-2xl">Explora algunas de las soluciones desarrolladas por HASSAN para responder a distintas necesidades de negocio.</p>
-            </div>
-        </section>
-        <section class="max-w-6xl mx-auto px-5 py-12 sm:py-16">
-            <div class="flex flex-wrap gap-3 mb-8" aria-label="Filtrar proyectos">
-                <button type="button" class="project-filter rounded-lg px-4 py-2 bg-brand-orange text-white font-semibold" data-filter="all" aria-pressed="true">Todos</button>
-                <button type="button" class="project-filter rounded-lg px-4 py-2 bg-white border border-slate-200 font-semibold" data-filter="web" aria-pressed="false">Sistemas web</button>
-                <button type="button" class="project-filter rounded-lg px-4 py-2 bg-white border border-slate-200 font-semibold" data-filter="movil" aria-pressed="false">Apps móviles</button>
-                <button type="button" class="project-filter rounded-lg px-4 py-2 bg-white border border-slate-200 font-semibold" data-filter="nube" aria-pressed="false">Nube y ERP</button>
-            </div>
-            <div id="projects-container" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" aria-live="polite">
-                <p class="col-span-full text-slate-600">Cargando proyectos…</p>
-            </div>
-        </section>
-        <section class="bg-white border-y border-slate-100">
-            <div class="max-w-6xl mx-auto px-5 py-12 flex flex-wrap items-center justify-between gap-5">
-                <div>
-                    <h2 class="font-display text-2xl font-extrabold text-brand-navy">¿Tienes un proyecto en mente?</h2>
-                    <p class="mt-2 text-slate-600">Conversemos sobre una solución para tu empresa.</p>
-                </div>
-                <a href="https://wa.me/51986122933?text=Hola%2C%20quiero%20conversar%20sobre%20un%20proyecto" class="px-6 py-3 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white font-bold">Contactar por WhatsApp</a>
-            </div>
-        </section>
-        <section class="max-w-6xl mx-auto px-5 py-12">
-            <h2 class="font-display text-2xl font-extrabold text-brand-navy">Nuestros servicios</h2>
-            <div class="flex flex-wrap gap-4 mt-5">
-                <a class="text-brand-orange font-semibold underline" href="../desarrollo-software-a-medida/">Desarrollo de software a medida</a>
-                <a class="text-brand-orange font-semibold underline" href="../desarrollo-paginas-web/">Desarrollo de páginas web</a>
-                <a class="text-brand-orange font-semibold underline" href="../desarrollo-apps-moviles/">Desarrollo de apps móviles</a>
-            </div>
-        </section>
-    </main>
-    <footer class="bg-brand-navy text-slate-300">
-        <div class="max-w-6xl mx-auto px-5 py-8 flex flex-wrap justify-between gap-4 text-sm">
-            <span>© 2026 Desarrolladores HASSAN</span>
-            <a href="../" class="hover:text-brand-orange">Volver al inicio</a>
-            <a href="https://wa.me/51986122933" class="hover:text-brand-orange">Contactar por WhatsApp</a>
-        </div>
-    </footer>
-    <div class="fixed bottom-6 right-6 z-50 flex items-center group">
-        <div class="mr-3 bg-white text-slate-800 text-xs font-semibold px-3.5 py-2 rounded-xl shadow-xl border border-slate-200 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-x-2 group-hover:translate-x-0 pointer-events-none hidden sm:block whitespace-nowrap">¡Chatea con un asesor técnico!</div>
-        <a href="https://wa.me/51986122933?text=Hola,%20deseo%20más%20información%20sobre%20los%20servicios%20de%20Desarrolladores%20HASSAN" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" class="relative flex items-center justify-center w-14 h-14 bg-emerald-500 hover:bg-emerald-600 text-white rounded-full shadow-2xl transition-transform duration-300 hover:scale-110 focus:outline-none">
-            <span class="absolute inset-0 rounded-full bg-emerald-400 opacity-75 animate-ping pointer-events-none"></span>
-            <i data-lucide="message-circle" class="w-7 h-7 relative z-10"></i>
-        </a>
-    </div>
-    <script>
-        lucide.createIcons();
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        mobileMenuBtn.addEventListener('click', () => {
-            const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
-            mobileMenuBtn.setAttribute('aria-expanded', String(!isExpanded));
-            mobileMenu.classList.toggle('hidden');
-        });
-        document.querySelectorAll('.mobile-link').forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-                mobileMenuBtn.setAttribute('aria-expanded', 'false');
-            });
-        });
+ <header id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 py-3 bg-brand-navy/95 backdrop-blur-md border-b border-white/10">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+ <div class="flex items-center justify-between">
+ <a href="../#inicio" class="flex items-center gap-3 group">
+ <div class="relative bg-white rounded-xl p-1.5 shadow-md border border-white/20 group-hover:border-brand-orange transition-all duration-300">
+ <img src="../img/logo.png" alt="Logo Desarrolladores HASSAN" class="h-10 sm:h-12 w-auto object-contain rounded-lg">
+ </div>
+ <div class="flex flex-col">
+ <span class="text-[10px] sm:text-xs font-semibold tracking-widest text-slate-300 uppercase">DESARROLLADORES</span>
+ <span class="font-display text-lg sm:text-xl font-extrabold tracking-tight text-white leading-none">HASSAN<span class="text-brand-orange">.</span></span>
+ </div>
+ </a>
+ <nav class="hidden md:flex items-center space-x-1 lg:space-x-6">
+ <a href="../index.html" class="text-sm font-medium text-white hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Inicio</a>
+ <a href="../desarrollo-software-a-medida/" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Software</a>
+ <a href="../desarrollo-paginas-web/" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Páginas web</a>
+ <a href="../desarrollo-apps-moviles/" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Apps</a>
+ <a href="../proyectos/" class="text-sm font-medium text-slate-300 hover:text-brand-orange transition-colors px-3 py-2 rounded-lg">Proyectos</a>
+ </nav>
+ <div class="hidden md:flex items-center gap-2">
+ <a href="../login.php" class="inline-flex items-center px-3 py-2 text-sm font-semibold text-slate-200 hover:text-white bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl">
+ <i data-lucide="lock" class="w-4 h-4 mr-2"></i>Iniciar Sesión
+ </a>
+ <a href="../#contacto" class="inline-flex items-center px-3 py-2 text-sm font-semibold text-white bg-brand-orange hover:bg-brand-orangeHover rounded-xl shadow-glow">
+ Cotizar Proyecto<i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+ </a>
+ </div>
+ <div class="md:hidden flex items-center">
+ <button id="mobile-menu-btn" type="button" class="text-slate-300 hover:text-white p-2 rounded-lg focus:outline-none" aria-label="Abrir Menú" aria-expanded="false">
+ <i data-lucide="menu" id="menu-icon" class="w-7 h-7"></i>
+ </button>
+ </div>
+ </div>
+ </div>
+ <nav id="mobile-menu" class="hidden md:hidden bg-brand-navy/95 backdrop-blur-xl border-b border-white/10 px-4 pt-2 pb-6 space-y-2 mt-3" aria-label="Navegación móvil">
+ <a href="../index.html#inicio" class="mobile-link block px-4 py-2.5 text-base font-medium text-white hover:bg-white/5 rounded-lg">Inicio</a>
+ <a href="../desarrollo-software-a-medida/" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Software</a>
+ <a href="../desarrollo-paginas-web/" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Páginas web</a>
+ <a href="../desarrollo-apps-moviles/" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Apps</a>
+ <a href="../proyectos/" class="mobile-link block px-4 py-2.5 text-base font-medium text-slate-300 hover:bg-white/5 rounded-lg">Proyectos</a>
+ </nav>
+ </header>
+ <main>
+ <section class="bg-brand-navy text-white">
+ <div class="max-w-6xl mx-auto px-5 pt-32 pb-16 sm:pt-36 sm:pb-20">
+ <p class="text-brand-orange font-bold uppercase tracking-widest text-sm mb-4">Casos de trabajo</p>
+ <h1 class="font-display text-4xl sm:text-5xl font-black max-w-4xl leading-tight">Proyectos de software, web y aplicaciones móviles</h1>
+ <p class="mt-5 text-lg text-slate-300 max-w-2xl">Explora algunas de las soluciones desarrolladas por HASSAN para responder a distintas necesidades de negocio.</p>
+ </div>
+ </section>
+ <section class="max-w-6xl mx-auto px-5 py-12 sm:py-16">
+ <div class="flex flex-wrap gap-3 mb-8" aria-label="Filtrar proyectos">
+ <button type="button" class="project-filter rounded-lg px-4 py-2 bg-brand-orange text-white font-semibold" data-filter="all" aria-pressed="true">Todos</button>
+ <button type="button" class="project-filter rounded-lg px-4 py-2 bg-white border border-slate-200 font-semibold" data-filter="web" aria-pressed="false">Sistemas web</button>
+ <button type="button" class="project-filter rounded-lg px-4 py-2 bg-white border border-slate-200 font-semibold" data-filter="movil" aria-pressed="false">Apps móviles</button>
+ <button type="button" class="project-filter rounded-lg px-4 py-2 bg-white border border-slate-200 font-semibold" data-filter="nube" aria-pressed="false">Nube y ERP</button>
+ </div>
+ <div id="projects-container" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" aria-live="polite">
+ <p class="col-span-full text-slate-600">Cargando proyectos…</p>
+ </div>
+ </section>
+ <section class="bg-white border-y border-slate-100">
+ <div class="max-w-6xl mx-auto px-5 py-12 flex flex-wrap items-center justify-between gap-5">
+ <div>
+ <h2 class="font-display text-2xl font-extrabold text-brand-navy">¿Tienes un proyecto en mente?</h2>
+ <p class="mt-2 text-slate-600">Conversemos sobre una solución para tu empresa.</p>
+ </div>
+ <a href="https://wa.me/51986122933?text=Hola%2C%20quiero%20conversar%20sobre%20un%20proyecto" class="px-6 py-3 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white font-bold">Contactar por WhatsApp</a>
+ </div>
+ </section>
+ <section class="max-w-6xl mx-auto px-5 py-12">
+ <h2 class="font-display text-2xl font-extrabold text-brand-navy">Nuestros servicios</h2>
+ <div class="flex flex-wrap gap-4 mt-5">
+ <a class="text-brand-orange font-semibold underline" href="../desarrollo-software-a-medida/">Desarrollo de software a medida</a>
+ <a class="text-brand-orange font-semibold underline" href="../desarrollo-paginas-web/">Desarrollo de páginas web</a>
+ <a class="text-brand-orange font-semibold underline" href="../desarrollo-apps-moviles/">Desarrollo de apps móviles</a>
+ </div>
+ </section>
+ </main>
+ <footer class="bg-brand-navy text-slate-300">
+ <div class="max-w-6xl mx-auto px-5 py-8 flex flex-wrap justify-between gap-4 text-sm">
+ <span>© 2026 Desarrolladores HASSAN</span>
+ <a href="../" class="hover:text-brand-orange">Volver al inicio</a>
+ <a href="https://wa.me/51986122933" class="hover:text-brand-orange">Contactar por WhatsApp</a>
+ </div>
+ </footer>
+ <div class="fixed bottom-6 right-6 z-50 flex items-center group">
+ <div class="mr-3 bg-white text-slate-800 text-xs font-semibold px-3.5 py-2 rounded-xl shadow-xl border border-slate-200 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-x-2 group-hover:translate-x-0 pointer-events-none hidden sm:block whitespace-nowrap">¡Chatea con un asesor técnico!</div>
+ <a href="https://wa.me/51986122933?text=Hola,%20deseo%20más%20información%20sobre%20los%20servicios%20de%20Desarrolladores%20HASSAN" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" class="relative flex items-center justify-center w-14 h-14 bg-emerald-500 hover:bg-emerald-600 text-white rounded-full shadow-2xl transition-transform duration-300 hover:scale-110 focus:outline-none">
+ <span class="absolute inset-0 rounded-full bg-emerald-400 opacity-75 animate-ping pointer-events-none"></span>
+ <i data-lucide="message-circle" class="w-7 h-7 relative z-10"></i>
+ </a>
+ </div>
+ <script>
+ lucide.createIcons();
+ const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+ const mobileMenu = document.getElementById('mobile-menu');
+ mobileMenuBtn.addEventListener('click', () => {
+ const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+ mobileMenuBtn.setAttribute('aria-expanded', String(!isExpanded));
+ mobileMenu.classList.toggle('hidden');
+ });
+ document.querySelectorAll('.mobile-link').forEach(link => {
+ link.addEventListener('click', () => {
+ mobileMenu.classList.add('hidden');
+ mobileMenuBtn.setAttribute('aria-expanded', 'false');
+ });
+ });
 
-        const container = document.getElementById('projects-container');
-        const buttons = Array.from(document.querySelectorAll('.project-filter'));
-        let projects = [];
+ const container = document.getElementById('projects-container');
+ const buttons = Array.from(document.querySelectorAll('.project-filter'));
+ let projects = [];
 
-        function safeHttpUrl(value) {
-            try {
-                const normalized = String(value).trim();
-                const url = /^https?:\/\//i.test(normalized)
-                    ? new URL(normalized)
-                    : new URL(normalized.replace(/^\/+/, ''), new URL('../', window.location.href));
-                return url.protocol === 'http:' || url.protocol === 'https:' ? url.href : '';
-            } catch {
-                return '';
-            }
-        }
+ function safeHttpUrl(value) {
+ try {
+ const normalized = String(value).trim();
+ const url = /^https?:\/\//i.test(normalized)
+ ? new URL(normalized)
+ : new URL(normalized.replace(/^\/+/, ''), new URL('../', window.location.href));
+ return url.protocol === 'http:' || url.protocol === 'https:' ? url.href : '';
+ } catch {
+ return '';
+ }
+ }
 
-        function renderProjects(filter) {
-            container.replaceChildren();
-            const visible = projects.filter(project => filter === 'all' || project.categoria === filter);
-            if (!visible.length) {
-                const message = document.createElement('p');
-                message.className = 'col-span-full text-slate-600';
-                message.textContent = projects.length ? 'No hay proyectos en esta categoría.' : 'Aún no hay proyectos publicados.';
-                container.appendChild(message);
-                return;
-            }
+ function renderProjects(filter) {
+ container.replaceChildren();
+ const visible = projects.filter(project => filter === 'all' || project.categoria === filter);
+ if (!visible.length) {
+ const message = document.createElement('p');
+ message.className = 'col-span-full text-slate-600';
+ message.textContent = projects.length ? 'No hay proyectos en esta categoría.' : 'Aún no hay proyectos publicados.';
+ container.appendChild(message);
+ return;
+ }
 
-            visible.forEach(project => {
-                const card = document.createElement('article');
-                card.className = 'overflow-hidden rounded-2xl bg-white border border-slate-200 shadow-sm';
+ visible.forEach(project => {
+ const card = document.createElement('article');
+ card.className = 'overflow-hidden rounded-2xl bg-white border border-slate-200 shadow-sm';
 
-                const imageUrl = safeHttpUrl(project.imagen || '');
-                if (imageUrl) {
-                    const image = document.createElement('img');
-                    image.src = imageUrl;
-                    image.alt = project.titulo || 'Proyecto de HASSAN';
-                    image.loading = 'lazy';
-                    image.className = 'w-full h-48 object-cover';
-                    card.appendChild(image);
-                }
+ const imageUrl = safeHttpUrl(project.imagen || '');
+ if (imageUrl) {
+ const image = document.createElement('img');
+ image.src = imageUrl;
+ image.alt = project.titulo || 'Proyecto de HASSAN';
+ image.loading = 'lazy';
+ image.className = 'w-full h-48 object-cover';
+ card.appendChild(image);
+ }
 
-                const content = document.createElement('div');
-                content.className = 'p-6';
-                const title = document.createElement('h2');
-                title.className = 'font-display text-xl font-bold text-brand-navy';
-                title.textContent = project.titulo || 'Proyecto';
-                const description = document.createElement('p');
-                description.className = 'mt-3 text-slate-600 text-sm leading-relaxed';
-                description.textContent = project.descripcion || '';
-                content.append(title, description);
+ const content = document.createElement('div');
+ content.className = 'p-6';
+ const title = document.createElement('h2');
+ title.className = 'font-display text-xl font-bold text-brand-navy';
+ title.textContent = project.titulo || 'Proyecto';
+ const description = document.createElement('p');
+ description.className = 'mt-3 text-slate-600 text-sm leading-relaxed';
+ description.textContent = project.descripcion || '';
+ content.append(title, description);
 
-                if (Array.isArray(project.tecnologias) && project.tecnologias.length) {
-                    const technologies = document.createElement('p');
-                    technologies.className = 'mt-4 text-xs text-slate-500';
-                    technologies.textContent = project.tecnologias.join(' · ');
-                    content.appendChild(technologies);
-                }
+ if (Array.isArray(project.tecnologias) && project.tecnologias.length) {
+ const technologies = document.createElement('p');
+ technologies.className = 'mt-4 text-xs text-slate-500';
+ technologies.textContent = project.tecnologias.join(' · ');
+ content.appendChild(technologies);
+ }
 
-                const demoUrl = safeHttpUrl(project.demo_url || '');
-                if (demoUrl) {
-                    const demo = document.createElement('a');
-                    demo.href = demoUrl;
-                    demo.target = '_blank';
-                    demo.rel = 'noopener noreferrer';
-                    demo.className = 'inline-block mt-4 text-sm font-semibold text-brand-orange underline';
-                    demo.textContent = 'Ver demo';
-                    content.appendChild(demo);
-                }
-                card.appendChild(content);
-                container.appendChild(card);
-            });
-        }
+ const demoUrl = safeHttpUrl(project.demo_url || '');
+ if (demoUrl) {
+ const demo = document.createElement('a');
+ demo.href = demoUrl;
+ demo.target = '_blank';
+ demo.rel = 'noopener noreferrer';
+ demo.className = 'inline-block mt-4 text-sm font-semibold text-brand-orange underline';
+ demo.textContent = 'Ver demo';
+ content.appendChild(demo);
+ }
+ card.appendChild(content);
+ container.appendChild(card);
+ });
+ }
 
-        buttons.forEach(button => button.addEventListener('click', () => {
-            buttons.forEach(item => {
-                item.setAttribute('aria-pressed', String(item === button));
-                item.classList.toggle('bg-brand-orange', item === button);
-                item.classList.toggle('text-white', item === button);
-                item.classList.toggle('bg-white', item !== button);
-                item.classList.toggle('border', item !== button);
-                item.classList.toggle('border-slate-200', item !== button);
-            });
-            renderProjects(button.getAttribute('data-filter'));
-        }));
+ buttons.forEach(button => button.addEventListener('click', () => {
+ buttons.forEach(item => {
+ item.setAttribute('aria-pressed', String(item === button));
+ item.classList.toggle('bg-brand-orange', item === button);
+ item.classList.toggle('text-white', item === button);
+ item.classList.toggle('bg-white', item !== button);
+ item.classList.toggle('border', item !== button);
+ item.classList.toggle('border-slate-200', item !== button);
+ });
+ renderProjects(button.getAttribute('data-filter'));
+ }));
 
-        fetch('../api/proyectos.php', { cache: 'no-store' })
-            .then(response => {
-                if (!response.ok) throw new Error('HTTP ' + response.status);
-                return response.json();
-            })
-            .then(data => {
-                if (!Array.isArray(data)) throw new Error('Respuesta inválida');
-                projects = data;
-                renderProjects('all');
-            })
-            .catch(error => {
-                console.error('Error cargando proyectos:', error);
-                container.replaceChildren();
-                const message = document.createElement('p');
-                message.className = 'col-span-full text-slate-600';
-                message.textContent = 'No se pudieron cargar los proyectos en este momento.';
-                container.appendChild(message);
-            });
-    </script>
+ fetch('../api/proyectos.php', { cache: 'no-store' })
+.then(response => {
+ if (!response.ok) throw new Error('HTTP ' + response.status);
+ return response.json();
+ })
+.then(data => {
+ if (!Array.isArray(data)) throw new Error('Respuesta inválida');
+ projects = data;
+ renderProjects('all');
+ })
+.catch(error => {
+ console.error('Error cargando proyectos:', error);
+ container.replaceChildren();
+ const message = document.createElement('p');
+ message.className = 'col-span-full text-slate-600';
+ message.textContent = 'No se pudieron cargar los proyectos en este momento.';
+ container.appendChild(message);
+ });
+ </script>
 </body>
 </html>
